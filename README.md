@@ -1,0 +1,1 @@
+# ninjagomax.github.io
